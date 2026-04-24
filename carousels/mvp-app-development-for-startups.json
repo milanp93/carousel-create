@@ -1,0 +1,73 @@
+{
+  "name": "mvp-app-development-for-startups",
+  "brandColor": "#CADD57",
+  "backgroundStyle": "dark",
+  "slides": [
+    {
+      "type": "cover",
+      "topicLabel": "MVP Playbook",
+      "hookText": "Most MVPs die\nbefore **one line**\nof code is written.\n__Here's why.__"
+    },
+    {
+      "type": "content",
+      "heading": "The **MVP trap**",
+      "body": "Founders hear MVP\nand think cheap v1.\nSo they build too little\nor __too much__."
+    },
+    {
+      "type": "content",
+      "heading": "The **real cost**",
+      "body": "6 months burned.\n$40K gone.\nInvestors asking questions.\nAnd still __no launch__."
+    },
+    {
+      "type": "content",
+      "heading": "An MVP is a **decision tool**",
+      "body": "Not a small app.\nIt answers one thing:\nWill users __complete the core action__?"
+    },
+    {
+      "type": "checklist",
+      "heading": "**Cut** these from v1",
+      "variant": "x",
+      "items": [
+        "Admin layers",
+        "Edge-case settings",
+        "Messaging systems",
+        "Reports dashboards",
+        "AI bolted on"
+      ]
+    },
+    {
+      "type": "checklist",
+      "heading": "**Keep** these in v1",
+      "variant": "check",
+      "items": [
+        "Clean onboarding",
+        "The core workflow",
+        "Authentication",
+        "Basic admin",
+        "Analytics to learn"
+      ]
+    },
+    {
+      "type": "content",
+      "heading": "The **warning sign**",
+      "body": "If an agency says yes\nto every feature —\nthat's not service.\nThat's __how budgets die__."
+    },
+    {
+      "type": "stat",
+      "value": "8 WEEKS",
+      "label": "From scope to **shipped** MVP",
+      "sublabel": "Fixed price. Fixed scope."
+    },
+    {
+      "type": "content",
+      "heading": "Launch isn't the **finish line**",
+      "body": "It's the start\nof real evidence.\nWhat do users __come back for__?"
+    },
+    {
+      "type": "cta",
+      "ctaText": "Comment **MVP**\nfor the free\n__8-week playbook__",
+      "ctaSubtext": "No pitch. Just the scope sheet we use to ship in 8 weeks.",
+      "handle": "@bezimeniit"
+    }
+  ]
+}
